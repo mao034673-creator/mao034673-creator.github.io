@@ -44,6 +44,19 @@ body[data-scene=home] #audio{width:clamp(44px,3.6vw,70px);filter:drop-shadow(0 1
     url("./assets/meadow.webp") center center/cover;
   filter:saturate(.88);
 }
+.intro{
+  position:absolute;left:7.2%;top:29%;transform:translateY(-50%);pointer-events:none;
+  color:var(--paper);text-shadow:0 1px 4px #082948bb;font-size:min(1.32vw,2.4dvh);
+}
+.intro span{display:flex;align-items:center;gap:.9em;font:italic 1.12em Georgia,serif;letter-spacing:.08em}
+.intro span:before{content:"";width:2.5em;height:1px;background:currentColor}
+.intro h1{font:700 3.08em/1.25 var(--serif);letter-spacing:.05em;margin:.32em 0}
+.intro p{line-height:1.9;letter-spacing:.05em}
+@media(max-aspect-ratio:1/1){
+  .intro{top:10%;left:5%;transform:none;font-size:2.4vw}
+  .intro h1{font-size:1.9em}
+  .intro span,.intro p{display:none}
+}
 #portal{
   width:min(36dvh,37vw);aspect-ratio: .54;position:absolute;bottom:var(--base);left:var(--x);
   transform:translateX(-50%);isolation:isolate;
